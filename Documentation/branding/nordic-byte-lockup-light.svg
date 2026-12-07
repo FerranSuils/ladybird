@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" width="250" height="64" role="img" aria-label="Nordic Byte">
+  <!-- Mark and wordmark from the header of https://nordicbyte.co.uk/ -->
+  <svg x="0" y="2" width="38" height="60" viewBox="110 -24 548 816" aria-hidden="true">
+    <g>
+    <defs>
+      <clipPath id="ll-l"><rect x="0" y="-50" width="445" height="900"/></clipPath>
+      <clipPath id="ll-r"><rect x="445" y="-50" width="400" height="900"/></clipPath>
+    </defs>
+    <polygon points="445,0 634,366 488,690 455,612 563,367 448,140 437,160 168,768 134,688" fill="#0085D6" clip-path="url(#ll-l)"/>
+    <polygon points="445,0 634,366 488,690 455,612 563,367 448,140 437,160 168,768 134,688" fill="#F26B1D" clip-path="url(#ll-r)"/>
+  </g>
+  </svg>
+  <text x="52" y="43" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="700" font-size="32" letter-spacing="-0.64">
+    <tspan fill="#0B1220">Nordic </tspan><tspan fill="#F26B1D">Byte</tspan>
+  </text>
+</svg>

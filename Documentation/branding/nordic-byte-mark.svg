@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 -24 548 816" role="img" aria-label="Nordic Byte">
+  <!-- Mark copied from the header SVG on https://nordicbyte.co.uk/ -->
+  <g>
+    <defs>
+      <clipPath id="mk-l"><rect x="0" y="-50" width="445" height="900"/></clipPath>
+      <clipPath id="mk-r"><rect x="445" y="-50" width="400" height="900"/></clipPath>
+    </defs>
+    <polygon points="445,0 634,366 488,690 455,612 563,367 448,140 437,160 168,768 134,688" fill="#0085D6" clip-path="url(#mk-l)"/>
+    <polygon points="445,0 634,366 488,690 455,612 563,367 448,140 437,160 168,768 134,688" fill="#F26B1D" clip-path="url(#mk-r)"/>
+  </g>
+</svg>
