@@ -124,12 +124,12 @@ TextSelectionColors panel_text_selection(QPalette::ColorGroup, QColor const& tex
 // The accent, deep enough that white text on it stays clear.
 QColor accent_fill();
 
-// The fill of a primary button, a blue that white text stays clear on.
+// The fill of a primary button. Nordic Byte orange, darkened until white text stays clear.
 QColor primary();
 // The fill of the selected row of a menu or a list navigated with the keyboard.
 QColor selected_row();
 
-// The color of Ladybird's logomark on the chrome: Ladybird purple in the neutral theme, and a tinted theme's base color,
+// The color of the logomark on the chrome: Nordic Byte orange in the neutral theme, and a tinted theme's base color,
 // so the window shows a single hue.
 QColor logomark();
 
