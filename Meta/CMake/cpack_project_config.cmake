@@ -16,9 +16,9 @@ if (CPACK_GENERATOR STREQUAL "INNOSETUP")
     set(CPACK_MONOLITHIC_INSTALL ON)
     set(CPACK_INSTALL_CMAKE_PROJECTS "${build_directory}" "${project_name}" "${only_component_that_the_installer_installs}" /)
 
-    set(CPACK_PACKAGE_NAME "Ladybird")
-    set(CPACK_PACKAGE_INSTALL_DIRECTORY "Ladybird")
-    set(CPACK_PACKAGE_EXECUTABLES "ladybird;Ladybird")
+    set(CPACK_PACKAGE_NAME "Nordic Byte")
+    set(CPACK_PACKAGE_INSTALL_DIRECTORY "Nordic Byte")
+    set(CPACK_PACKAGE_EXECUTABLES "ladybird;Nordic Byte")
     set(CPACK_CREATE_DESKTOP_LINKS ladybird)
 
     set(oldest_windows_that_qt_runs_on 10.0.17763)
