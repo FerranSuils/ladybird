@@ -6,6 +6,16 @@
         <style>
             html {
                 color-scheme: light dark;
+                font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+                background: #f7f5f2;
+                color: #0b1220;
+            }
+
+            @media (prefers-color-scheme: dark) {
+                html {
+                    background: #0b1220;
+                    color: #f7f5f2;
+                }
             }
 
             header {
@@ -17,7 +27,14 @@
             }
 
             a {
+                color: #a8410c;
                 text-decoration: none;
+            }
+
+            @media (prefers-color-scheme: dark) {
+                a {
+                    color: #ffaa66;
+                }
             }
 
             a:focus,
