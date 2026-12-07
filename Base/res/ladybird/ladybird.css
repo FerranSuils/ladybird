@@ -1,138 +1,141 @@
 :root {
-    --indigo-10: #a5a6f2;
-    --indigo-20: #8a88eb;
-    --indigo-30: #6851d6;
-    --indigo-40: #553fc4;
-    --indigo-50: #4d37b8;
-    --indigo-60: #3c28a1;
-    --indigo-80: #301f82;
-    --indigo-100: #2a1373;
-    --indigo-300: #260f73;
-    --indigo-500: #1d0c59;
-    --indigo-900: #190c4a;
-    --indigo: var(--indigo-100);
+    /* Nordic Byte scales from nordicbyte.co.uk tokens.css. The old names remain so existing rules keep resolving. */
+    --indigo-10: #fff4eb;
+    --indigo-20: #ffe4cc;
+    --indigo-30: #ffc999;
+    --indigo-40: #ffaa66;
+    --indigo-50: #ff8a3d;
+    --indigo-60: #f26b1d;
+    --indigo-80: #d4540f;
+    --indigo-100: #a8410c;
+    --indigo-300: #7c310b;
+    --indigo-500: #51210a;
+    --indigo-900: #3a1807;
+    --indigo: var(--indigo-60);
 
-    --violet-10: #e0d4ff;
-    --violet-20: #cab5ff;
-    --violet-30: #c3abff;
-    --violet-40: #b496ff;
-    --violet-50: #ab8ef5;
-    --violet-60: #9d7cf2;
-    --violet-80: #936fed;
-    --violet-100: #8a64e5;
-    --violet-300: #8257e6;
-    --violet-500: #7a4ce6;
-    --violet-900: #6a39db;
-    --violet: var(--violet-100);
+    --violet-10: #eef1f7;
+    --violet-20: #d9dfec;
+    --violet-30: #b3bdd6;
+    --violet-40: #8896b8;
+    --violet-50: #5f7096;
+    --violet-60: #40517a;
+    --violet-80: #2b3b60;
+    --violet-100: #1f2d4b;
+    --violet-300: #162239;
+    --violet-500: #101a2e;
+    --violet-900: #0b1220;
+    --violet: var(--violet-900);
 
-    --slate-blue-10: #cbe0f7;
-    --slate-blue-20: #c1d9f5;
-    --slate-blue-30: #b6d2f2;
-    --slate-blue-40: #a8c8ed;
-    --slate-blue-50: #97bce6;
-    --slate-blue-60: #86add9;
-    --slate-blue-80: #77a1d1;
-    --slate-blue-100: #6d98cc;
-    --slate-blue-300: #5c8ecc;
-    --slate-blue-500: #5484bf;
-    --slate-blue-900: #4872a3;
-    --slate-blue: var(--slate-blue-100);
+    --slate-blue-10: #f7f5f2;
+    --slate-blue-20: #efece7;
+    --slate-blue-30: #e2ded7;
+    --slate-blue-40: #cbc6bd;
+    --slate-blue-50: #a39e95;
+    --slate-blue-60: #6b675f;
+    --slate-blue-80: #5a574f;
+    --slate-blue-100: #3e3c37;
+    --slate-blue-300: #2a2925;
+    --slate-blue-500: #1a1917;
+    --slate-blue-900: #0f0e0d;
+    --slate-blue: var(--slate-blue-80);
 }
 
 /**
- * The Quiet design's colors for Ladybird's own pages.
+ * Colors for Nordic Byte's own pages, from nordicbyte.co.uk.
  */
 
 @media (prefers-color-scheme: light) {
     :root {
-        --page: #ffffff;
-        --text: #1d1d1f;
-        --body: #3a3a40;
-        --muted: #5d5d64;
-        --separator: #dcdce0;
-        --separator-soft: #ececef;
-        --control: rgba(0, 0, 0, 0.06);
-        --control-hover: rgba(0, 0, 0, 0.075);
-        --control-pressed: rgba(0, 0, 0, 0.09);
+        --page: #f7f5f2;
+        --text: #0b1220;
+        --body: #3e3c37;
+        --muted: #5a574f;
+        --separator: #e2ded7;
+        --separator-soft: #efece7;
+        --control: rgba(11, 18, 32, 0.06);
+        --control-hover: rgba(11, 18, 32, 0.08);
+        --control-pressed: rgba(11, 18, 32, 0.1);
         --segment: #ffffff;
-        --hover-faint: rgba(0, 0, 0, 0.04);
-        --surface: #fbfbfc;
-        --tile: #f3f3f5;
-        --edge: rgba(0, 0, 0, 0.1);
-        --popover-shadow: 0 14px 36px rgba(0, 0, 0, 0.16);
-        --dialog-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
-        --field-edge: rgba(0, 0, 0, 0.04);
-        --link: #0a66d0;
-        --checkbox-edge: #6e6e75;
-        --error: #b3261e;
-        --success: #208a3a;
-        --warning: #8a4700;
-        --warning-icon: #b25d00;
-        --badge-background: rgba(106, 57, 219, 0.12);
-        --badge-text: #4d2bb0;
-        --brand: #6a39db;
-        --switch-off: #bcbcc2;
+        --hover-faint: rgba(11, 18, 32, 0.04);
+        --surface: #ffffff;
+        --tile: #efece7;
+        --edge: rgba(11, 18, 32, 0.1);
+        --popover-shadow: 0 14px 36px rgba(11, 18, 32, 0.16);
+        --dialog-shadow: 0 18px 40px rgba(11, 18, 32, 0.2);
+        --field-edge: rgba(11, 18, 32, 0.04);
+        --link: #a8410c;
+        --checkbox-edge: #6b675f;
+        --error: #c23232;
+        --success: #197a52;
+        --warning: #8f5c0e;
+        --warning-icon: #8f5c0e;
+        --badge-background: rgba(242, 107, 29, 0.14);
+        --badge-text: #a8410c;
+        --brand: #f26b1d;
+        --on-primary: #0b1220;
+        --switch-off: #cbc6bd;
         --preview-tab: #ffffff;
-        --preview-tab-inactive: #cfcfd4;
-        --preview-tab-current: #bdbdc3;
-        --preview-field: #e6e6e9;
+        --preview-tab-inactive: #e2ded7;
+        --preview-tab-current: #cbc6bd;
+        --preview-field: #efece7;
         --preview-sidebar-field: #ffffff;
         --choice: var(--primary);
-        --choice-fill: rgba(10, 102, 208, 0.08);
+        --choice-fill: rgba(242, 107, 29, 0.12);
     }
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --page: #1c1c1e;
-        --text: #f2f2f5;
-        --body: #dcdce1;
-        --muted: #acacb4;
-        --separator: #3d3d42;
-        --separator-soft: #333337;
-        --control: rgba(255, 255, 255, 0.1);
-        --control-hover: rgba(255, 255, 255, 0.12);
-        --control-pressed: rgba(255, 255, 255, 0.14);
-        --segment: #48484e;
-        --hover-faint: rgba(255, 255, 255, 0.04);
-        --surface: #333336;
-        --tile: #2c2c2f;
-        --edge: rgba(255, 255, 255, 0.12);
+        --page: #0b1220;
+        --text: #f7f5f2;
+        --body: #d9dfec;
+        --muted: #b3bdd6;
+        --separator: #1f2d4b;
+        --separator-soft: #162239;
+        --control: rgba(247, 245, 242, 0.1);
+        --control-hover: rgba(247, 245, 242, 0.14);
+        --control-pressed: rgba(247, 245, 242, 0.18);
+        --segment: #1f2d4b;
+        --hover-faint: rgba(247, 245, 242, 0.04);
+        --surface: #101a2e;
+        --tile: #162239;
+        --edge: rgba(247, 245, 242, 0.12);
         --popover-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
         --dialog-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
-        --field-edge: rgba(255, 255, 255, 0.06);
-        --link: #6aa8ff;
-        --checkbox-edge: #9a9aa2;
-        --error: #ff9a8f;
-        --success: #30b14f;
-        --warning: #f2a33a;
-        --warning-icon: #f2a33a;
-        --badge-background: rgba(150, 110, 255, 0.22);
-        --badge-text: #c9b5ff;
-        --brand: #7a4ce6;
-        --switch-off: #48484e;
-        --preview-tab: #2e2e31;
-        --preview-tab-inactive: #4a4a50;
-        --preview-tab-current: #5b5b61;
-        --preview-field: #3a3a3e;
-        --preview-sidebar-field: #55555b;
-        --choice: #3d8bff;
-        --choice-fill: rgba(61, 139, 255, 0.16);
+        --field-edge: rgba(247, 245, 242, 0.06);
+        --link: #ffaa66;
+        --checkbox-edge: #8896b8;
+        --error: #ff7a7a;
+        --success: #4cc38a;
+        --warning: #ffc247;
+        --warning-icon: #ffc247;
+        --badge-background: rgba(255, 138, 61, 0.22);
+        --badge-text: #ffaa66;
+        --brand: #ff8a3d;
+        --on-primary: #0b1220;
+        --switch-off: #2b3b60;
+        --preview-tab: #162239;
+        --preview-tab-inactive: #1f2d4b;
+        --preview-tab-current: #2b3b60;
+        --preview-field: #101a2e;
+        --preview-sidebar-field: #1f2d4b;
+        --choice: #ff8a3d;
+        --choice-fill: rgba(255, 138, 61, 0.18);
     }
 }
 
 :root {
-    /* The accent is used for focus rings, selection and switches that are on. The primary action is a darker blue
-       that white text stays clear on. */
-    --accent: #0a7aff;
-    --primary: #0a66d0;
-    --primary-hover: #0959b8;
-    --primary-pressed: #084ea2;
+    /* The accent is Nordic Byte orange. Primary buttons use that orange with navy text, as on the site. */
+    --accent: #f26b1d;
+    --primary: #f26b1d;
+    --primary-hover: #d4540f;
+    --primary-pressed: #a8410c;
+    --on-primary: #0b1220;
 
     /* A focus ring is a fine line of the focus edge color right outside the focused control, in a wider, fainter
-       halo. On a dark page it is a lighter blue, as the accent itself is too deep there. */
+       halo. On a dark page it is a lighter orange. */
     --focus-edge: var(--accent);
-    --focus-ring: rgba(10, 122, 255, 0.16);
+    --focus-ring: rgba(242, 107, 29, 0.28);
 
     /* Names that the pages' own styles use for the colors above. */
     --text-color: var(--text);
@@ -159,15 +162,19 @@
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --focus-edge: rgba(64, 140, 255, 0.75);
-        --focus-ring: rgba(64, 140, 255, 0.16);
+        --accent: #ff8a3d;
+        --primary: #ff8a3d;
+        --primary-hover: #ffaa66;
+        --primary-pressed: #f26b1d;
+        --focus-edge: #ff8a3d;
+        --focus-ring: rgba(255, 138, 61, 0.28);
         --hover-overlay: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
     }
 }
 
 * {
     color-scheme: light dark;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
     margin: 0;
     padding: 0;
@@ -203,7 +210,7 @@ button.secondary-button {
 }
 
 button.primary-button {
-    color: white;
+    color: var(--on-primary);
     background-color: var(--primary);
     font-weight: 500;
 }
