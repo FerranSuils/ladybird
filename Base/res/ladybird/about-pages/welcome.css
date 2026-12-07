@@ -27,9 +27,22 @@ header {
 }
 
 .logomark {
-    width: 56px;
-    height: 46.8px;
-    color: var(--brand);
+    width: 48px;
+    height: auto;
+}
+
+.logomark-dark {
+    display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    .logomark-light {
+        display: none;
+    }
+
+    .logomark-dark {
+        display: block;
+    }
 }
 
 header h1 {
