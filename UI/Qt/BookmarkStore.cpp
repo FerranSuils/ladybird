@@ -151,6 +151,16 @@ static Vector<BookmarkItem> create_default_bookmarks()
             .date_added = now,
             .last_modified = now,
             .data = BookmarkItem::Bookmark {
+                .url = URL::Parser::basic_parse("https://nordicbyte.co.uk/"sv).release_value(),
+                .title = "Nordic Byte"_string,
+                .favicon_hash = {},
+            },
+        },
+        {
+            .id = generate_random_uuid(),
+            .date_added = now,
+            .last_modified = now,
+            .data = BookmarkItem::Bookmark {
                 .url = URL::Parser::basic_parse("https://ladybird.org/"sv).release_value(),
                 .title = "Ladybird"_string,
                 .favicon_hash = {},
