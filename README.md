@@ -1,4 +1,9 @@
-# Ladybird
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Documentation/branding/nordic-byte-lockup-dark.svg">
+  <img alt="Nordic Byte" src="Documentation/branding/nordic-byte-lockup-light.svg" width="250">
+</picture>
+
+# Nordic Byte
 
 [Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.
 
