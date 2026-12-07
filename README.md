@@ -13,6 +13,10 @@
 > After a crash, you can read the crash report and decide whether to send it.
 > Our [privacy policy](https://ladybird.org/privacy/) has the details.
 
+## Nordic Byte's fork
+
+This repository is [Nordic Byte LTD](https://nordicbyte.co.uk/)'s fork of [Ladybird](https://github.com/LadybirdBrowser/ladybird). Nordic Byte is at [nordicbyte.co.uk](https://nordicbyte.co.uk/). Ladybird remains the upstream project, and the copyright notices in the source stay with the Ladybird developers. The [license](LICENSE) is still the 2-clause BSD license.
+
 ## Features
 
 We aim to build a complete, usable browser for the modern web.
@@ -39,11 +43,11 @@ At the moment, many core library support components are inherited from SerenityO
 
 ## How do I run this?
 
-Download the alpha release for Linux or macOS from [ladybird.org](https://ladybird.org/download/).
+Build this fork from source. The [build instructions](Documentation/BuildInstructionsLadybird.md) are the upstream Ladybird instructions, and they still apply: the browser binary is still named `ladybird`.
 
-To build it yourself, see the [build instructions](Documentation/BuildInstructionsLadybird.md).
+Upstream publishes its own alpha builds at [ladybird.org](https://ladybird.org/download/). Those builds are Ladybird, not this fork.
 
-Ladybird runs on Linux, macOS, Windows (with WSL2), and many other \*Nixes.
+The fork runs on Linux, macOS, Windows (with WSL2), and many other \*Nixes.
 
 ## How do I read the documentation?
 
@@ -61,4 +65,4 @@ The project participation guidelines can be found in [`CONTRIBUTING.md`](CONTRIB
 
 ## License
 
-Ladybird is licensed under a 2-clause BSD license.
+Ladybird is licensed under a 2-clause BSD license. This fork keeps that license and the upstream copyright notices.
