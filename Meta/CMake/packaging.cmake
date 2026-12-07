@@ -24,10 +24,10 @@ set(CPACK_ARCHIVE_LADYBIRD_RUNTIME_FILE_NAME "ladybird-${ladybird_package_name}"
 set(CPACK_ARCHIVE_LADYBIRD_SYMBOLS_FILE_NAME "ladybird-symbols-${ladybird_package_name}")
 
 set(CPACK_PACKAGE_VERSION "${LADYBIRD_BROWSER_VERSION}")
-set(CPACK_PACKAGE_VENDOR "Ladybird Browser Initiative")
-set(CPACK_PACKAGE_CONTACT "Ladybird Browser Initiative <contact@ladybird.org>")
+set(CPACK_PACKAGE_VENDOR "Nordic Byte LTD")
+set(CPACK_PACKAGE_CONTACT "Nordic Byte LTD <info@nordicbyte.co.uk>")
 set(CPACK_PACKAGE_DESCRIPTION
-    "Ladybird is a truly independent web browser, using a novel engine based on web standards.")
+    "Nordic Byte is Nordic Byte LTD's fork of Ladybird, a web browser with an engine based on web standards.")
 set(CPACK_PROJECT_CONFIG_FILE "${CMAKE_CURRENT_LIST_DIR}/cpack_project_config.cmake")
 set(CPACK_LADYBIRD_PACKAGE_INSTALL_PREFIX "${LADYBIRD_PACKAGE_INSTALL_PREFIX}")
 set(CPACK_LADYBIRD_RESOURCE_DIRECTORY "${CMAKE_INSTALL_DATADIR}/Lagom")
