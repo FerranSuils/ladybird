@@ -244,7 +244,8 @@ static ColorThemeDefinition color_theme_definition(WebView::ColorTheme theme)
 
     switch (theme) {
     case WebView::ColorTheme::Neutral:
-        return {};
+        // Nordic Byte orange, with no surface tint, so the chrome keeps its neutral palette.
+        return { .accent = rgb(0xf26b1d) };
     case WebView::ColorTheme::Harbor:
         return from_base_color(0x2f6fd6);
     case WebView::ColorTheme::Glacier:
@@ -560,10 +561,10 @@ QColor primary()
 {
     if (s_color_theme.accent.has_value())
         return accent_fill();
-    return rgb(0x0a66d0);
+    return rgb(0xd4540f);
 }
 
-// A selected row is filled with the primary blue, a little softer on the dark appearance.
+// A selected row is filled with the primary color, a little softer on the dark appearance.
 QColor selected_row()
 {
     if (s_color_theme.accent.has_value())
@@ -571,12 +572,12 @@ QColor selected_row()
     return is_dark() ? rgb(0x2463b8) : primary();
 }
 
-// A tinted theme's logomark clears 4.5:1 on both the strip and the toolbar, as the Ladybird button sits on either,
+// A tinted theme's logomark clears 4.5:1 on both the strip and the toolbar, as the browser button sits on either,
 // depending on where the tabs are.
 QColor logomark()
 {
     if (!s_color_theme.accent.has_value())
-        return is_dark() ? rgb(0xa684ff) : rgb(0x4b22ad);
+        return is_dark() ? rgb(0xff8a3d) : rgb(0xf26b1d);
     auto adjustment = is_dark() ? Adjustment::Lighten : Adjustment::Darken;
     auto color = with_contrast(*s_color_theme.accent, chrome().strip, 4.5f, adjustment);
     return with_contrast(color, chrome().toolbar, 4.5f, adjustment);
