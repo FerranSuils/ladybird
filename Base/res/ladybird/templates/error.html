@@ -6,35 +6,36 @@
         <style>
             :root {
                 color-scheme: light dark;
-                font-family:
-                    -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+                font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
                 font-size: 13px;
 
-                --danger: #b3261e;
-                --danger-tint: rgba(179, 38, 30, 0.08);
-                --page: #ffffff;
-                --text: #1d1d1f;
-                --body: #3a3a40;
-                --muted: #5d5d64;
-                --control: rgba(0, 0, 0, 0.06);
-                --control-hover: rgba(0, 0, 0, 0.09);
-                --primary: #0a66d0;
-                --primary-hover: #0959b8;
-                --focus-edge: #0a7aff;
-                --focus-ring: rgba(10, 122, 255, 0.16);
+                --danger: #c23232;
+                --danger-tint: rgba(194, 50, 50, 0.08);
+                --page: #f7f5f2;
+                --text: #0b1220;
+                --body: #3e3c37;
+                --muted: #5a574f;
+                --control: rgba(11, 18, 32, 0.06);
+                --control-hover: rgba(11, 18, 32, 0.10);
+                --primary: #f26b1d;
+                --primary-hover: #d4540f;
+                --focus-edge: #f26b1d;
+                --focus-ring: rgba(242, 107, 29, 0.28);
             }
             @media (prefers-color-scheme: dark) {
                 :root {
-                    --danger: #ff9a8f;
-                    --danger-tint: rgba(255, 154, 143, 0.12);
-                    --page: #1c1c1e;
-                    --text: #f2f2f5;
-                    --body: #dcdce1;
-                    --muted: #acacb4;
-                    --control: rgba(255, 255, 255, 0.1);
-                    --control-hover: rgba(255, 255, 255, 0.14);
-                    --focus-edge: rgba(64, 140, 255, 0.75);
-                    --focus-ring: rgba(64, 140, 255, 0.16);
+                    --primary: #ff8a3d;
+                    --primary-hover: #ffaa66;
+                    --danger: #ff7a7a;
+                    --danger-tint: rgba(255, 122, 122, 0.14);
+                    --page: #0b1220;
+                    --text: #f7f5f2;
+                    --body: #d9dfec;
+                    --muted: #b3bdd6;
+                    --control: rgba(247, 245, 242, 0.10);
+                    --control-hover: rgba(247, 245, 242, 0.16);
+                    --focus-edge: #ff8a3d;
+                    --focus-ring: rgba(255, 138, 61, 0.28);
                 }
             }
             body {
@@ -113,7 +114,7 @@
                 cursor: pointer;
             }
             button {
-                color: #ffffff;
+                color: #0b1220;
                 background: var(--primary);
                 font-weight: 500;
             }
@@ -192,7 +193,7 @@
             <h1>%heading% %failed_host%</h1>
             <p class="network-message">%error_message%</p>
             <div class="certificate-warning">
-                <p>Ladybird blocked this connection because it couldn’t verify the site’s identity.</p>
+                <p>Nordic Byte blocked this connection because it couldn’t verify the site’s identity.</p>
                 <p>Someone could be trying to read your passwords or messages.</p>
             </div>
             <div class="actions">
